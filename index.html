@@ -1,28 +1,324 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="home.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Midaeon LLC | Power. Prestige. Purpose.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css" />
 </head>
-<body>
-    <nav>
-        <ul class="ul">
-            <li><a href="#">Home</a></li>
-            <li><a href="#">About</a></li>
-            <li><a href="#">Contact</a></li>
-            <li><a href="#">Login</a></li>
-        </ul>
-    </nav>
-
-    <div class="myimage">
-        <div class="imageContent">
-            <marquee behavior="" direction=""><h1>Welcome to my first hero</h1></marquee>
-            <h3>A place of practice and growth</h3>
-            <button class="myButton">Register now</button>
-
+<body data-page="home" class="antialiased">
+  <header class="fixed inset-x-0 top-0 z-50 bg-black/70 backdrop-blur border-b border-white/5">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <img data-logo src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Midaeon logo" class="w-12 h-12 object-contain" />
+        <div>
+          <p class="text-lg font-semibold tracking-wide">Midaeon LLC</p>
+          <p class="text-xs uppercase tracking-[0.3em] text-white/60">Power. Prestige. Purpose.</p>
         </div>
+      </a>
+      <nav class="hidden desktop-menu lg:flex items-center gap-8 text-sm uppercase tracking-[0.25em]">
+        <a data-nav-link data-page="home" href="index.html" class="relative nav-underline">Home</a>
+        <a data-nav-link data-page="about" href="about.html" class="relative nav-underline">About</a>
+        <div class="relative group mega-group">
+          <a data-nav-link data-page="divisions" href="divisions.html" class="relative nav-underline flex items-center gap-2">
+            Divisions
+            <span class="text-[0.65rem] tracking-normal text-white/60" aria-hidden="true">▾</span>
+          </a>
+          <div class="mega-panel pointer-events-none absolute left-1/2 top-full mt-6 w-[520px] -translate-x-1/2 rounded-3xl border border-white/10 bg-black/95 p-6 shadow-2xl backdrop-blur-xl transition-all duration-300 opacity-0 translate-y-3 group-hover:opacity-100 group-hover:translate-y-0 group-hover:pointer-events-auto group-focus-within:opacity-100 group-focus-within:translate-y-0 group-focus-within:pointer-events-auto">
+            <div class="grid grid-cols-2 gap-4 text-left normal-case tracking-normal text-white/80">
+              <a href="divisions.html#security" class="mega-link">
+                <span class="text-xs uppercase tracking-[0.4em] text-white/50">Division 01</span>
+                <p class="mt-2 font-semibold text-white">Risk Management &amp; Advanced Securities</p>
+                <p class="mt-2 text-sm text-white/60">Strategic security solutions, threat assessment, and smart automation.</p>
+              </a>
+              <a href="divisions.html#real-estate" class="mega-link">
+                <span class="text-xs uppercase tracking-[0.4em] text-white/50">Division 02</span>
+                <p class="mt-2 font-semibold text-white">Real Estate Management &amp; Client Concierge</p>
+                <p class="mt-2 text-sm text-white/60">Property brokerage, luxury management, and concierge support.</p>
+              </a>
+              <a href="divisions.html#foundation" class="mega-link">
+                <span class="text-xs uppercase tracking-[0.4em] text-white/50">Division 03</span>
+                <p class="mt-2 font-semibold text-white">Midaeon Foundation</p>
+                <p class="mt-2 text-sm text-white/60">Community upliftment, food outreach, and youth empowerment.</p>
+              </a>
+              <a href="divisions.html#polo" class="mega-link">
+                <span class="text-xs uppercase tracking-[0.4em] text-white/50">Division 04</span>
+                <p class="mt-2 font-semibold text-white">Midaeon Polo &amp; Community</p>
+                <p class="mt-2 text-sm text-white/60">Polo leadership, sponsorship, and Fort Midaeon © lifestyle.</p>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="relative group mega-group">
+          <a data-nav-link data-page="services" href="services.html" class="relative nav-underline flex items-center gap-2">
+            Services
+            <span class="text-[0.65rem] tracking-normal text-white/60" aria-hidden="true">▾</span>
+          </a>
+          <div class="mega-panel pointer-events-none absolute left-1/2 top-full mt-6 w-[520px] -translate-x-1/2 rounded-3xl border border-white/10 bg-black/95 p-6 shadow-2xl backdrop-blur-xl transition-all duration-300 opacity-0 translate-y-3 group-hover:opacity-100 group-hover:translate-y-0 group-hover:pointer-events-auto group-focus-within:opacity-100 group-focus-within:translate-y-0 group-focus-within:pointer-events-auto">
+            <div class="grid grid-cols-2 gap-4 text-left normal-case tracking-normal text-white/80">
+              <a href="services.html#cross-disciplinary" class="mega-link">
+                <span class="text-xs uppercase tracking-[0.4em] text-white/50">Strength 01</span>
+                <p class="mt-2 font-semibold text-white">Cross-disciplinary expertise</p>
+                <p class="mt-2 text-sm text-white/60">Security engineering, property management, and social development.</p>
+              </a>
+              <a href="services.html#end-to-end" class="mega-link">
+                <span class="text-xs uppercase tracking-[0.4em] text-white/50">Strength 02</span>
+                <p class="mt-2 font-semibold text-white">End-to-end delivery</p>
+                <p class="mt-2 text-sm text-white/60">Assessment, design, implementation, and continuous management.</p>
+              </a>
+              <a href="services.html#compliance" class="mega-link">
+                <span class="text-xs uppercase tracking-[0.4em] text-white/50">Strength 03</span>
+                <p class="mt-2 font-semibold text-white">Compliance &amp; assurance</p>
+                <p class="mt-2 text-sm text-white/60">International standards, reporting, and due diligence.</p>
+              </a>
+              <a href="services.html#community" class="mega-link">
+                <span class="text-xs uppercase tracking-[0.4em] text-white/50">Strength 04</span>
+                <p class="mt-2 font-semibold text-white">Social credibility</p>
+                <p class="mt-2 text-sm text-white/60">Foundation and polo programs that advance community engagement.</p>
+              </a>
+              <a href="services.html#concierge" class="mega-link">
+                <span class="text-xs uppercase tracking-[0.4em] text-white/50">Strength 05</span>
+                <p class="mt-2 font-semibold text-white">Professional concierge</p>
+                <p class="mt-2 text-sm text-white/60">24/7 personalized client management across security and property.</p>
+              </a>
+              <a href="services.html#global" class="mega-link">
+                <span class="text-xs uppercase tracking-[0.4em] text-white/50">Strength 06</span>
+                <p class="mt-2 font-semibold text-white">Global reach</p>
+                <p class="mt-2 text-sm text-white/60">Europe, Middle East, and Africa delivery with local precision.</p>
+              </a>
+            </div>
+          </div>
+        </div>
+        <a data-nav-link data-page="foundation" href="foundation.html" class="relative nav-underline">Foundation</a>
+        <a data-nav-link data-page="polo" href="polo.html" class="relative nav-underline">Polo</a>
+        <a data-nav-link data-page="contact" href="contact.html" class="relative nav-underline">Contact</a>
+      </nav>
+      <button data-menu-toggle class="mobile-menu lg:hidden inline-flex flex-col gap-1.5 items-end" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobile-nav">
+        <span class="block w-8 h-0.5 bg-white"></span>
+        <span class="block w-6 h-0.5 bg-white"></span>
+        <span class="block w-4 h-0.5 bg-white"></span>
+      </button>
     </div>
+    <div data-mobile-overlay class="hidden fixed inset-0 bg-black/80"></div>
+    <div id="mobile-nav" data-mobile-menu class="hidden lg:hidden absolute inset-x-0 top-full bg-black border-t border-white/10">
+      <div class="px-6 py-6 space-y-6 text-sm uppercase tracking-[0.3em]">
+        <a data-nav-link data-page="home" href="index.html" class="block">Home</a>
+        <a data-nav-link data-page="about" href="about.html" class="block">About</a>
+        <a data-nav-link data-page="divisions" href="divisions.html" class="block">Divisions</a>
+        <a data-nav-link data-page="services" href="services.html" class="block">Services</a>
+        <a data-nav-link data-page="foundation" href="foundation.html" class="block">Foundation</a>
+        <a data-nav-link data-page="polo" href="polo.html" class="block">Polo</a>
+        <a data-nav-link data-page="contact" href="contact.html" class="block">Contact</a>
+        <div class="border-t border-white/10 pt-6 space-y-4 text-left normal-case tracking-normal text-white/70">
+          <div>
+            <p class="text-xs uppercase tracking-[0.4em] text-white/50">Divisions Snapshot</p>
+            <a href="divisions.html" class="block mt-3 text-sm font-semibold text-white uppercase tracking-[0.3em]">View All Divisions</a>
+          </div>
+          <div class="space-y-3 text-sm text-white/70">
+            <div>
+              <a href="divisions.html#security" class="block text-white">Risk Management &amp; Advanced Securities</a>
+              <p class="text-xs text-white/50">Strategic security and smart automation.</p>
+            </div>
+            <div>
+              <a href="divisions.html#real-estate" class="block text-white">Real Estate Management &amp; Client Concierge</a>
+              <p class="text-xs text-white/50">Property brokerage, design, and concierge support.</p>
+            </div>
+            <div>
+              <a href="divisions.html#foundation" class="block text-white">Midaeon Foundation</a>
+              <p class="text-xs text-white/50">Community upliftment and youth empowerment.</p>
+            </div>
+            <div>
+              <a href="divisions.html#polo" class="block text-white">Midaeon Polo &amp; Community</a>
+              <p class="text-xs text-white/50">Polo leadership and Fort Midaeon © lifestyle.</p>
+            </div>
+          </div>
+        </div>
+        <div class="border-t border-white/10 pt-6 space-y-4 text-left normal-case tracking-normal text-white/70">
+          <div>
+            <p class="text-xs uppercase tracking-[0.4em] text-white/50">Service Highlights</p>
+            <a href="services.html" class="block mt-3 text-sm font-semibold text-white uppercase tracking-[0.3em]">Explore Services</a>
+          </div>
+          <div class="space-y-3 text-sm text-white/70">
+            <div>
+              <a href="services.html#cross-disciplinary" class="block text-white">Cross-disciplinary expertise</a>
+              <p class="text-xs text-white/50">Integrated security, property, and social development.</p>
+            </div>
+            <div>
+              <a href="services.html#end-to-end" class="block text-white">End-to-end delivery</a>
+              <p class="text-xs text-white/50">Turnkey implementation and operational management.</p>
+            </div>
+            <div>
+              <a href="services.html#compliance" class="block text-white">Compliance &amp; assurance</a>
+              <p class="text-xs text-white/50">International standards and due diligence.</p>
+            </div>
+            <div>
+              <a href="services.html#community" class="block text-white">Social credibility</a>
+              <p class="text-xs text-white/50">Foundation and polo programs driving engagement.</p>
+            </div>
+            <div>
+              <a href="services.html#concierge" class="block text-white">Professional concierge</a>
+              <p class="text-xs text-white/50">24/7 personalized client management.</p>
+            </div>
+            <div>
+              <a href="services.html#global" class="block text-white">Global reach</a>
+              <p class="text-xs text-white/50">Europe, Middle East, and Africa with local precision.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="pt-24">
+    <!-- Hero Section -->
+    <section class="relative min-h-[80vh] flex items-center hero-slider">
+      <div data-slide class="hero-slide" style="background-image: url('assets/images/security.svg');"></div>
+      <div data-slide class="hero-slide hidden" style="background-image: url('assets/images/real-estate.svg');"></div>
+      <div data-slide class="hero-slide hidden" style="background-image: url('assets/images/foundation.svg');"></div>
+      <div data-slide class="hero-slide hidden" style="background-image: url('assets/images/polo.svg');"></div>
+      <div class="absolute inset-0 bg-black/70"></div>
+      <div class="relative z-10 max-w-6xl mx-auto px-6 py-24">
+        <p class="text-sm uppercase tracking-[0.5em] text-white/60 mb-6">Risk Mitigation | Advanced Securities | Real Estate Management | Client Concierge</p>
+        <h1 class="text-4xl md:text-6xl font-bold leading-tight max-w-3xl">We provide strategic assurance for modern enterprises.</h1>
+        <p class="mt-6 text-lg md:text-xl text-white/80">Defined by Polo. Committed to Philanthropy.</p>
+        <div class="mt-10 flex flex-wrap gap-4">
+          <a href="divisions.html" class="px-8 py-3 rounded-full btn-gold text-sm uppercase tracking-[0.3em]">Explore Divisions</a>
+          <a href="contact.html" class="px-8 py-3 rounded-full btn-outline text-sm uppercase tracking-[0.3em]">Contact Us</a>
+        </div>
+      </div>
+      <div class="relative z-10 flex items-center justify-between w-full max-w-6xl mx-auto px-6 pb-12">
+        <button type="button" data-slide-prev class="hidden md:inline-flex items-center justify-center w-12 h-12 border border-white/20 rounded-full text-white/70 hover:text-white hover:border-white transition">&#8592;</button>
+        <div class="hero-indicators flex items-center justify-center mx-auto md:mx-0">
+          <button type="button" data-slide-indicator aria-label="Security"></button>
+          <button type="button" data-slide-indicator aria-label="Real Estate"></button>
+          <button type="button" data-slide-indicator aria-label="Foundation"></button>
+          <button type="button" data-slide-indicator aria-label="Polo"></button>
+        </div>
+        <button type="button" data-slide-next class="hidden md:inline-flex items-center justify-center w-12 h-12 border border-white/20 rounded-full text-white/70 hover:text-white hover:border-white transition">&#8594;</button>
+      </div>
+    </section>
+
+    <!-- Overview -->
+    <section class="py-24" id="overview">
+      <div class="max-w-6xl mx-auto px-6 grid lg:grid-cols-3 gap-16 items-center reveal">
+        <div class="lg:col-span-2 space-y-6">
+          <h2 class="text-3xl font-semibold">Multidisciplinary excellence built on precision, professionalism, and purpose.</h2>
+          <p class="text-white/80">Midaeon LLC is a business-services supply company delivering strategic brokerage and operational excellence across advanced security solutions, real estate management, and philanthropy. We serve commercial, institutional, and private clients who require technically robust, professionally managed, and socially responsible solutions.</p>
+          <p class="text-white/70">Our strength lies in combining technical innovation with human insight — delivering tailored, compliant, and socially conscious services to clients who value excellence, discretion, and impact.</p>
+        </div>
+        <div class="bg-white/5 border border-white/10 rounded-3xl p-8 space-y-4 gold-gradient">
+          <p class="uppercase text-sm tracking-[0.5em] text-white/60">Operating Regions</p>
+          <h3 class="text-2xl font-semibold">Europe, Middle East &amp; Africa</h3>
+          <p class="text-white/70">Our teams combine international standards with regional expertise to ensure every client and project meets unique operational excellence.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Divisions Cards -->
+    <section class="py-24 bg-white/5">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12 reveal">
+          <div>
+            <p class="text-sm uppercase tracking-[0.5em] text-white/60">Core Divisions</p>
+            <h2 class="text-3xl font-semibold mt-2">Integrated solutions protecting assets and communities.</h2>
+          </div>
+          <a href="divisions.html" class="px-6 py-3 rounded-full btn-outline text-xs uppercase tracking-[0.4em]">View All Divisions</a>
+        </div>
+        <div class="grid md:grid-cols-2 gap-8">
+          <a href="divisions.html#security" class="border border-white/10 rounded-3xl p-10 card-hover reveal">
+            <p class="text-xs uppercase tracking-[0.5em] text-white/50">Division 01</p>
+            <h3 class="text-2xl font-semibold mt-4 mb-4">Risk Management &amp; Advanced Securities</h3>
+            <p class="text-white/70">Tailored, end-to-end security services safeguarding people, property, and digital infrastructure through strategic solutions, assessments, and smart automation.</p>
+          </a>
+          <a href="divisions.html#real-estate" class="border border-white/10 rounded-3xl p-10 card-hover reveal">
+            <p class="text-xs uppercase tracking-[0.5em] text-white/50">Division 02</p>
+            <h3 class="text-2xl font-semibold mt-4 mb-4">Real Estate Management &amp; Client Concierge</h3>
+            <p class="text-white/70">Comprehensive property management, brokerage, design, procurement, and concierge support for high-value clients globally.</p>
+          </a>
+          <a href="foundation.html" class="border border-white/10 rounded-3xl p-10 card-hover reveal">
+            <p class="text-xs uppercase tracking-[0.5em] text-white/50">Division 03</p>
+            <h3 class="text-2xl font-semibold mt-4 mb-4">Midaeon Foundation</h3>
+            <p class="text-white/70">Philanthropy rooted in community upliftment, food outreach, youth empowerment, and inclusive social progress.</p>
+          </a>
+          <a href="polo.html" class="border border-white/10 rounded-3xl p-10 card-hover reveal">
+            <p class="text-xs uppercase tracking-[0.5em] text-white/50">Division 04</p>
+            <h3 class="text-2xl font-semibold mt-4 mb-4">Midaeon Polo &amp; Community</h3>
+            <p class="text-white/70">A premier sporting platform promoting leadership, lifestyle branding, and Fort Midaeon © merchandise experiences.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Value Proposition Highlights -->
+    <section class="py-24">
+      <div class="max-w-6xl mx-auto px-6 grid lg:grid-cols-3 gap-12 items-start">
+        <div class="space-y-4 reveal">
+          <p class="text-sm uppercase tracking-[0.5em] text-white/60">Value Proposition</p>
+          <h2 class="text-3xl font-semibold">Integrated solutions that protect, enhance, and sustain.</h2>
+          <p class="text-white/70">At Midaeon, we distinguish ourselves through a rare blend of technical precision, operational reliability, and human connection.</p>
+        </div>
+        <div class="lg:col-span-2 grid md:grid-cols-2 gap-8">
+          <div class="border border-white/10 rounded-3xl p-8 gold-gradient reveal">
+            <h3 class="text-xl font-semibold mb-3">Cross-disciplinary expertise</h3>
+            <p class="text-white/70 text-sm">A convergence of security engineering, property management, and social development — ensuring every solution is both technically advanced and socially conscious.</p>
+          </div>
+          <div class="border border-white/10 rounded-3xl p-8 gold-gradient reveal">
+            <h3 class="text-xl font-semibold mb-3">End-to-end delivery</h3>
+            <p class="text-white/70 text-sm">From risk assessment and system design to implementation, compliance, and continuous operational management, we deliver complete, turnkey service packages.</p>
+          </div>
+          <div class="border border-white/10 rounded-3xl p-8 gold-gradient reveal">
+            <h3 class="text-xl font-semibold mb-3">Compliance and assurance</h3>
+            <p class="text-white/70 text-sm">We maintain strict adherence to international regulations and standards, offering comprehensive reporting and due diligence for high-value and sensitive property assets.</p>
+          </div>
+          <div class="border border-white/10 rounded-3xl p-8 gold-gradient reveal">
+            <h3 class="text-xl font-semibold mb-3">Social credibility &amp; engagement</h3>
+            <p class="text-white/70 text-sm">Through the Midaeon Foundation and Polo initiatives, we strengthen community relations, promote sports and education, and demonstrate genuine corporate social responsibility.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-24 bg-white/5">
+      <div class="max-w-4xl mx-auto text-center px-6 reveal">
+        <h2 class="text-3xl font-semibold">Ready to align with a partner that balances assurance with impact?</h2>
+        <p class="mt-4 text-white/70">Midaeon delivers integrated security, property, and community services that reflect operational excellence and purposeful leadership.</p>
+        <div class="mt-8 flex flex-wrap justify-center gap-4">
+          <a href="services.html" class="px-8 py-3 rounded-full btn-gold text-sm uppercase tracking-[0.3em]">Discover Services</a>
+          <a href="contact.html" class="px-8 py-3 rounded-full btn-outline text-sm uppercase tracking-[0.3em]">Start a Conversation</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-16">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-12">
+      <div>
+        <img data-logo src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Midaeon logo" class="w-16 h-16 object-contain" />
+        <div class="footer-divider"></div>
+        <p class="text-white/70 text-sm">Midaeon LLC stands as a multidisciplinary enterprise built on precision, professionalism, and purpose.</p>
+      </div>
+      <div>
+        <h4 class="text-lg font-semibold">Contact</h4>
+        <div class="footer-divider"></div>
+        <p class="text-white/70 text-sm">Email: <a href="mailto:info@midaeon.com" class="text-white">info@midaeon.com</a></p>
+        <p class="text-white/70 text-sm">Phone: <a href="tel:+2349049206989" class="text-white">+234 904 920 6989</a></p>
+      </div>
+      <div>
+        <h4 class="text-lg font-semibold">Connect</h4>
+        <div class="footer-divider"></div>
+        <p class="text-white/70 text-sm">Instagram: <a href="https://instagram.com/midaeonfoundation" class="text-white" target="_blank" rel="noreferrer">@midaeonfoundation</a></p>
+        <p class="text-white/70 text-sm">Instagram: <a href="https://instagram.com/fortmidaeon" class="text-white" target="_blank" rel="noreferrer">@fortmidaeon</a></p>
+      </div>
+    </div>
+    <p class="text-center text-xs text-white/50 mt-12">© Midaeon LLC. Power. Prestige. Purpose.</p>
+  </footer>
+
+  <script src="js/logo-data.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
